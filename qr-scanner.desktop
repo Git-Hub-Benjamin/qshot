@@ -1,0 +1,10 @@
+[Desktop Entry]
+Name=QR Code Scanner
+Comment=Scan QR codes from screen region and open URLs
+Exec=/home/benji/bin/qr-scanner.sh
+Icon=camera-photo
+Type=Application
+Categories=Utility;
+Actions=Shortcut;
+
+X-KDE-Shortcuts=Meta+Shift+Q
